@@ -1,0 +1,141 @@
+/* Fondo general de la página */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background: url("img/fondo.jpg") no-repeat center center fixed;
+  background-size: cover;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  padding: 20px;
+}
+
+h1 {
+  color: #df610e;
+}
+
+button {
+  background-color: #007bff;
+  color: rgba(255, 255, 255, 0);
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+   /* Animación suave */
+    transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+button:hover {
+    background-color: #0056b3;
+    transform: scale(1.1); /* El botón crece un poco al pasar el cursor */
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+/* ---- Productos ---- */
+#productos {
+  margin-top: 40px;
+  padding: 20px;
+}
+
+#productos h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #222;
+}
+
+.productos-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+.producto {
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.producto img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.producto h3 {
+  margin: 10px 0;
+  color: #333;
+}
+
+.producto p {
+  font-size: 14px;
+  color: #666;
+}
+
+.precio {
+  display: block;
+  font-weight: bold;
+  margin: 10px 0;
+  font-size: 18px;
+  color: #007bff;
+}
+
+.btn-comprar {
+  background-color: #28a745;
+  color: rgb(255, 255, 255);
+  padding: 8px 16px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer; 
+
+   /* Animación suave */
+    transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+button:hover {
+    background-color: #00b309;
+    transform: scale(1.1); /* El botón crece un poco al pasar el cursor */
+    /* --- Sección Sobre Nosotros --- */
+}
+#sobre-nosotros {
+  background: rgba(255, 255, 255, 0.8);
+  padding: 40px;
+  margin-top: 20px;
+  border-radius: 10px;
+}
+
+.sobre-contenido {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  max-width: 900px;
+  margin: auto;
+}
+
+.sobre-contenido img {
+  width: 300px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.texto-sobre {
+  max-width: 500px;
+  text-align: left;
+}
+
+.texto-sobre h2 {
+  color: #df610e;
+  margin-bottom: 10px;
+}
+
+.texto-sobre p {
+  font-size: 18px;
+  line-height: 1.6;
+  color: #333;
+}
